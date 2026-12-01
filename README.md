@@ -1,4 +1,4 @@
-# Career Venture Lab — Team Lucas (`MKT-1` | Algebra 2)
+# Career Venture Lab — Team Start (`MKT-1` | Algebra 2)
 
 **Business:** Local-Business Marketing Agency (`MKT-1`)  
 **Course:** Algebra 2  
